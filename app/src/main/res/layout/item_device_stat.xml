@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:layout_marginTop="12dp">
+
+    <ImageView
+        android:id="@+id/iv_stat_icon"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:src="@drawable/ic_light"
+        app:tint="?attr/colorOnSecondaryContainer"
+        android:contentDescription="@string/device_type" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:layout_marginStart="12dp">
+
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/tv_stat_type"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="智能灯"
+            android:textSize="14sp"
+            android:textColor="?attr/colorOnSecondaryContainer" />
+
+        <com.google.android.material.progressindicator.LinearProgressIndicator
+            android:id="@+id/progress_stat"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            app:indicatorColor="?attr/colorPrimary"
+            android:progress="0"
+            android:max="100" />
+
+    </LinearLayout>
+
+    <com.google.android.material.textview.MaterialTextView
+        android:id="@+id/tv_stat_percentage"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="0%"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="?attr/colorOnSecondaryContainer"
+        android:layout_marginStart="8dp" />
+
+</LinearLayout>
